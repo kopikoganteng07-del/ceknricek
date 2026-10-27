@@ -1,0 +1,14 @@
+{
+  "repository": "kopikoganteng07-del/ceknricek",
+  "dataset": "Domain Database",
+  "updated_at": "2026-12-06 00-08-43 WIB",
+  "source_last_modified": "Sat, 05 Dec 2026 17:00:06 GMT",
+  "source_etag": "\"6b144316-ddd3cc3\"",
+  "domain_count": 10362399,
+  "raw_size_bytes": 232602819,
+  "zip_size_bytes": 72925003,
+  "sha256_raw": "5fceb1b96cf5394c385378fc9a5054e847a024c442fa055a53d5f0d29011edc8",
+  "sha256_zip": "bc4f1998dd880fe490ef3130fc4a097cd89e5f9a79f3991f550b72d6ce309ad9",
+  "added_count": 969,
+  "removed_count": 0
+}
